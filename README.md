@@ -22,7 +22,6 @@ I enjoy understanding a process, finding where work gets stuck, and building som
 | **[Shelf](https://github.com/rjyates/Shelf)** | A Rust book server and Flutter mobile client for a self-hosted reading library. Explore the source, API contract, architecture decisions, tests, and component releases. |
 | **[Luther](https://github.com/rjyates/luther)** | A local research-library prototype with PDF ingestion, SQLite full-text search, and optional Ollama analysis. Includes synthetic screenshots and verification notes. |
 | **[Homelab](https://github.com/rjyates/homelab)** | A documented case study in Home Assistant dashboards, automation, service integration, and recovery planning. Vera is my personal AI assistant project in development alongside this work. |
-| **[Qyrion](https://github.com/rjyates/Qyrion)** | A paused Python security prototype for TLS certificate inventory, evidence reports, and change comparisons. Preserved with its scope and limitations documented. |
 
 Earlier coursework includes a **[C++ search engine](https://github.com/rjyates/Search-Engine)**, a **[collaborative Java laser-tag interface](https://github.com/rjyates/Team10)**, and a **[Java game and map editor](https://github.com/rjyates/Legend-of-Zelda-Game)**.
 
