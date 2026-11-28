@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-labelledby="title desc">
   <title id="title">Regan Yates</title>
-  <desc id="desc">Technology, systems and thoughtful automation. Enterprise IT, embedded development and technology leadership.</desc>
+  <desc id="desc">Systems architecture, AI and automation. Software, infrastructure and technical leadership.</desc>
   <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#181825"/><stop offset="1" stop-color="#313244"/></linearGradient></defs>
   <rect width="1120" height="260" rx="18" fill="url(#bg)"/>
   <path d="M0 244H1120" stroke="#cba6f7" stroke-width="2" opacity=".3"/>
@@ -8,7 +8,7 @@
   <g font-family="Segoe UI,Arial,sans-serif">
     <text x="68" y="69" font-size="13" letter-spacing="3.2" fill="#cba6f7">SYSTEMS · SOFTWARE · STRATEGY</text>
     <text x="64" y="137" font-size="57" font-weight="600" letter-spacing="-1.5" fill="#cdd6f4">Regan Yates</text>
-    <text x="68" y="176" font-size="23" fill="#f2cdcd">Technology, systems &amp; thoughtful automation.</text>
-    <text x="68" y="211" font-size="15" fill="#a6adc8">Enterprise IT · Embedded development · Technology leadership</text>
+    <text x="68" y="176" font-size="23" fill="#f2cdcd">Systems architecture, AI &amp; automation.</text>
+    <text x="68" y="211" font-size="15" fill="#a6adc8">Software · Infrastructure · Technical leadership</text>
   </g>
 </svg>
