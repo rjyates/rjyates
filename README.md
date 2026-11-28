@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Regan Yates — Technology, systems and thoughtful automation" width="100%">
+  <img src="assets/banner.svg" alt="Regan Yates — systems architecture, AI and automation" width="100%">
 </p>
 
 <p align="center">
@@ -9,35 +9,24 @@
   <a href="https://github.com/rjyates/homelab"><img src="assets/buttons/homelab.svg" alt="Homelab" width="145" height="44"></a>
 </p>
 
-<p align="center"><a href="#ideas-in-practice">Projects</a> &nbsp;·&nbsp; <a href="#where-im-headed">My direction</a></p>
+## Technology that makes work easier
 
-## Building systems that make life and work better
+I'm Regan Yates. I work across enterprise IT operations, software and embedded development, with a growing focus on **systems architecture, AI, automation, and technical management**.
 
-I'm Regan. I love understanding how things work, noticing where a process gets in the way, and figuring out how technology could make it better.
+I enjoy understanding a process, finding where work gets stuck, and building something that helps. My projects explore self-hosted services, information retrieval, and integrations that give people more control over their tools.
 
-My interests sit across **systems architecture, automation, AI, infrastructure, and technology leadership**. I'm drawn to work that connects the technical details with the bigger picture: what people need, how an organization operates, and which problems are worth solving.
+## Selected work
 
-I enjoy hands-on development, but I'm just as interested in deciding **what should be built, why it matters, and how the pieces should fit together**.
-
-## What I love building
-
-- **Tools that remove repetitive work.** Turning manual steps into understandable workflows, with people retaining control over important decisions.
-- **Systems that connect information.** Making knowledge easier to organize, retrieve, and use, whether that means a research library or a personal assistant.
-- **Practical integrations.** Bringing software, devices, and services together around a useful experience, rather than adding technology for its own sake.
-
-I'm especially interested in **local-first AI and self-hosted systems**: how to make them useful, reliable, privacy-conscious, and maintainable. Cybersecurity informs that interest through identity, infrastructure, architecture, and thoughtful access boundaries.
-
-## Ideas in practice
-
-| Project | The question behind it |
+| Project | What you'll find |
 | :--- | :--- |
-| **[Luther](https://github.com/rjyates/luther)** | How can software help a researcher organize and explore a specialized body of literature? A local medieval-history research library with PDF ingestion, search, and optional Ollama-assisted analysis. |
-| **Vera** · In development | How could a personal assistant connect information, reduce administrative effort, and help with planning while preserving privacy and human approval? My ongoing exploration of AI, automation, and service integration. |
-| **[Home Assistant & homelab](https://github.com/rjyates/homelab)** · Personal projects | How can connected systems make everyday life more convenient without becoming a maintenance burden? A practical space for exploring dashboards, automation, self-hosting, and integration. |
-| **[Qyrion](https://github.com/rjyates/Qyrion)** · Security prototype | How can cryptographic inventory become understandable planning evidence? A local Python CLI for TLS certificate metadata, CBOM reports, evidence packs, comparisons, and prototype policy checks. |
-| **[Search Engine](https://github.com/rjyates/Search-Engine)** | How do documents become searchable information? A C++ project exploring tokenization, keyword retrieval, and term-frequency ranking. |
+| **[Shelf](https://github.com/rjyates/Shelf)** | A Rust book server and Flutter mobile client for a self-hosted reading library. Explore the source, API contract, architecture decisions, tests, and component releases. |
+| **[Luther](https://github.com/rjyates/luther)** | A local research-library prototype with PDF ingestion, SQLite full-text search, and optional Ollama analysis. Includes synthetic screenshots and verification notes. |
+| **[Homelab](https://github.com/rjyates/homelab)** | A documented case study in Home Assistant dashboards, automation, service integration, and recovery planning. Vera is my personal AI assistant project in development alongside this work. |
+| **[Qyrion](https://github.com/rjyates/Qyrion)** | A paused Python security prototype for TLS certificate inventory, evidence reports, and change comparisons. Preserved with its scope and limitations documented. |
 
-## Tools & technologies
+Earlier coursework includes a **[C++ search engine](https://github.com/rjyates/Search-Engine)**, a **[collaborative Java laser-tag interface](https://github.com/rjyates/Team10)**, and a **[Java game and map editor](https://github.com/rjyates/Legend-of-Zelda-Game)**.
+
+## Tools I work with
 
 <p align="center">
   <img src="assets/technologies/python.svg" alt="Python" width="104" height="65">
@@ -53,26 +42,10 @@ I'm especially interested in **local-first AI and self-hosted systems**: how to 
   <img src="assets/technologies/sqlite.svg" alt="SQLite" width="104" height="65">
 </p>
 
-## How I approach technology
+## Professional direction
 
-**Understand the problem before choosing the tool.** I care about the people and processes a system is meant to support.
+I'm developing toward **technology leadership**, with interests in technical management, infrastructure, solutions architecture, and business process improvement. I want to take on broader responsibility for technology decisions while continuing to build and learn.
 
-**Think across boundaries.** My background spans enterprise IT, embedded development, and software. I want to keep connecting those perspectives rather than limit myself to one specialty.
+I'm pursuing graduate study in information systems and cybersecurity management at the University of Arkansas, with expected completion in May 2027.
 
-**Make decisions explainable.** Clear documentation, understandable controls, and honest descriptions of what works matter as much as an interesting implementation.
-
-## Where I'm headed
-
-I'm developing toward **technology leadership**. I want to grow in technical architecture, business understanding, communication, and the judgment needed to lead meaningful technology initiatives.
-
-Technology operations and leadership, systems and infrastructure engineering, automation, and solutions architecture are all paths that interest me. I value opportunities to own a problem, work across teams, and understand both the technical and organizational consequences of a decision.
-
-My current foundation combines enterprise IT operations and embedded software development. I'm also pursuing a master's in **Management Information Systems**, with a **Cybersecurity Management** concentration, at the University of Arkansas — expected **May 2027**.
-
-## Beyond technology
-
-I love physics, astronomy, space, literature, and learning new things. My curiosity extends beyond technology and career development, and I want the things I build to support a fulfilling life as well as useful work.
-
----
-
-<sub>Systems · Software · Strategy — with Catppuccin Mocha accents.</sub>
+Outside technology, I enjoy physics, astronomy, space, literature, and learning new things.
