@@ -11,9 +11,9 @@
 
 ## Technology that makes work easier
 
-I'm Regan Yates. I work across enterprise IT operations, software and embedded development, with a growing focus on **systems architecture, AI, automation, and technical management**.
+I'm Regan Yates. My work brings together **IT operations, software architecture, and AI automation**. I lead service desk operations and software architecture, with experience in staff supervision, embedded development, and security-conscious technology adoption.
 
-I enjoy understanding a process, finding where work gets stuck, and building something that helps. My projects explore self-hosted services, information retrieval, and integrations that give people more control over their tools.
+I enjoy understanding a process, finding where work gets stuck, and building something that helps. My projects explore self-hosted services, information retrieval, and integrations that give people more control over their tools. I also develop shared rules and reusable skills for Claude Code and Codex, keeping code changes reviewable and consequential actions subject to human approval.
 
 ## Selected work
 
@@ -21,7 +21,7 @@ I enjoy understanding a process, finding where work gets stuck, and building som
 | :--- | :--- |
 | **[Shelf](https://github.com/rjyates/Shelf)** | A Rust book server and Flutter mobile client for a self-hosted reading library. Explore the source, API contract, architecture decisions, tests, and component releases. |
 | **[Luther](https://github.com/rjyates/luther)** | A local research-library prototype with PDF ingestion, SQLite full-text search, and optional Ollama analysis. Includes synthetic screenshots and verification notes. |
-| **[Homelab](https://github.com/rjyates/homelab)** | A documented case study in Home Assistant dashboards, automation, service integration, and recovery planning. Vera is my personal AI assistant project in development alongside this work. |
+| **[Homelab](https://github.com/rjyates/homelab)** | A documented case study in Home Assistant dashboards, automation, service integration, and recovery planning. My Hermes-based assistant, Vera, helps with daily workflows and homelab management, with human approval for consequential actions. |
 
 Earlier coursework includes a **[C++ search engine](https://github.com/rjyates/Search-Engine)**, a **[collaborative Java laser-tag interface](https://github.com/rjyates/Team10)**, and a **[Java game and map editor](https://github.com/rjyates/Legend-of-Zelda-Game)**.
 
@@ -43,8 +43,8 @@ Earlier coursework includes a **[C++ search engine](https://github.com/rjyates/S
 
 ## Professional direction
 
-I'm developing toward **technology leadership**, with interests in technical management, infrastructure, solutions architecture, and business process improvement. I want to take on broader responsibility for technology decisions while continuing to build and learn.
+I'm continuing to grow in **technology leadership**, with interests in technical management, infrastructure, solutions architecture, and AI governance. I want to connect hands-on engineering with better processes, clear technical decisions, and support for the people using and building these systems.
 
-I'm pursuing graduate study in information systems and cybersecurity management at the University of Arkansas, with expected completion in May 2027.
+I'm pursuing the Professional Master of Information Systems at the University of Arkansas, with a concentration in Cybersecurity Management and expected completion in May 2027.
 
 Outside technology, I enjoy physics, astronomy, space, literature, and learning new things.
